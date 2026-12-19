@@ -2,7 +2,7 @@
 
 Personal academic homepage for Pengteng Li, hosted with GitHub Pages.
 
-- Live site: https://hoantrbl.github.io/lipengteng.github.io/
+- Live site: https://hoantrbl.github.io/
 - Design inspired by [Manyuan Zhang](https://manyuan97.github.io/).
 - Local Lato fonts are distributed under the SIL Open Font License in assets/fonts/LICENSE.
 
