@@ -72,3 +72,10 @@ footer { font-size: 12px; color: var(--gray); text-align: center; margin-top: 40
   .entry img { width: 42px; }
   .entry span { grid-column: 2; }
 }
+
+article h3 a { color: inherit; }
+article h3 a:hover, article h3 a:focus-visible {
+  color: var(--blue);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
