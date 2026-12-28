@@ -65,16 +65,14 @@ article h3, article strong { color: #222; }
   height: 80px;
   object-fit: contain;
 }
-.entry img[src*="shenzhen-university"] { height: 76px; }
 .entry img[src*="logo-ai2"] { width: 80%; }
-.entry img[src*="tencent-youtu"] { height: 90px; }
 .entry img[src*="logo-gml"] {
   height: auto;
   aspect-ratio: 4.1;
   object-fit: cover;
   object-position: left;
 }
-.entry strong { font-size: 16px; }
+.entry strong { font-size: 16px; text-wrap: balance; line-height: 1.35; display: block; }
 .entry small { display: block; }
 @media (max-width: 900px) {
   .entry { grid-template-columns: var(--logo-width) minmax(0, 1fr); gap: 3px 20px; }
@@ -97,9 +95,8 @@ footer { font-size: 12px; color: var(--gray); text-align: center; margin-top: 40
   #publications article { grid-template-columns: 1fr; gap: 12px; margin-top: 30px; }
   .paper-cover img { height: auto; max-height: 200px; }
   .entry { --logo-width: clamp(96px, 29vw, 154px); column-gap: 14px; }
-  .entry img, .entry img[src*="shenzhen-university"] { height: 60px; }
+  .entry img { height: 60px; }
   .entry img[src*="logo-ai2"] { width: 95%; }
-  .entry img[src*="tencent-youtu"] { height: 72px; }
   .entry strong { font-size: 15px; }
 }
 
