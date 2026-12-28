@@ -50,9 +50,37 @@ article h3, article strong { color: #222; }
 .paper-cover img { display: block; width: 100%; height: 145px; object-fit: contain; }
 #honors, #experience, footer { border-top: 1px solid var(--line); padding-top: 27px; }
 #honors h3 { margin-bottom: 5px; }
-.entry { display: grid; grid-template-columns: 52px 1fr auto; gap: 18px; align-items: center; margin-bottom: 18px; }
-.entry img { width: 52px; height: 44px; object-fit: contain; }
+.entry {
+  --logo-width: 184px;
+  display: grid;
+  grid-template-columns: var(--logo-width) minmax(0, 1fr) auto;
+  gap: 24px;
+  align-items: center;
+  margin: 24px 0;
+}
+.entry img {
+  display: block;
+  justify-self: center;
+  width: 100%;
+  height: 80px;
+  object-fit: contain;
+}
+.entry img[src*="shenzhen-university"] { height: 76px; }
+.entry img[src*="logo-ai2"] { width: 80%; }
+.entry img[src*="tencent-youtu"] { height: 90px; }
+.entry img[src*="logo-gml"] {
+  height: auto;
+  aspect-ratio: 4.1;
+  object-fit: cover;
+  object-position: left;
+}
+.entry strong { font-size: 16px; }
 .entry small { display: block; }
+@media (max-width: 900px) {
+  .entry { grid-template-columns: var(--logo-width) minmax(0, 1fr); gap: 3px 20px; }
+  .entry img { grid-row: 1 / 3; }
+  .entry span { grid-column: 2; }
+}
 ul { padding-left: 18px; }
 li { margin: 5px 0; }
 em { margin-left: 12px; }
@@ -68,9 +96,11 @@ footer { font-size: 12px; color: var(--gray); text-align: center; margin-top: 40
   .filters { gap: 0 15px; margin-top: 8px; }
   #publications article { grid-template-columns: 1fr; gap: 12px; margin-top: 30px; }
   .paper-cover img { height: auto; max-height: 200px; }
-  .entry { grid-template-columns: 42px 1fr; gap: 4px 14px; }
-  .entry img { width: 42px; }
-  .entry span { grid-column: 2; }
+  .entry { --logo-width: clamp(96px, 29vw, 154px); column-gap: 14px; }
+  .entry img, .entry img[src*="shenzhen-university"] { height: 60px; }
+  .entry img[src*="logo-ai2"] { width: 95%; }
+  .entry img[src*="tencent-youtu"] { height: 72px; }
+  .entry strong { font-size: 15px; }
 }
 
 article h3 a { color: inherit; }
